@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="14" fill="#060606"/>
+  <!-- Pokeball design -->
+  <circle cx="32" cy="32" r="22" fill="none" stroke="#E50914" stroke-width="4"/>
+  <line x1="10" y1="32" x2="54" y2="32" stroke="#E50914" stroke-width="4"/>
+  <circle cx="32" cy="32" r="7" fill="#060606" stroke="#E50914" stroke-width="4"/>
+  <circle cx="32" cy="32" r="3" fill="#E50914"/>
+  <!-- Top half red fill -->
+  <path d="M10 32 A22 22 0 0 1 54 32 Z" fill="#E50914" opacity="0.15"/>
+  <!-- T B P T letters hint -->
+  <text x="32" y="14" text-anchor="middle" font-size="7" font-weight="900" fill="#E50914" font-family="Arial,sans-serif">TBPT</text>
+</svg>
